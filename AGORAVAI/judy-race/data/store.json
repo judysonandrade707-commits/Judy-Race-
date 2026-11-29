@@ -1,5 +1,5 @@
 {
-  "next_id": 6,
+  "next_id": 11,
   "drags": [
     {
       "id": 1,
@@ -8,6 +8,14 @@
       "photo": "",
       "scores": {
         "BEST LOOK": 10
+      },
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
       },
       "ranking": [
         "EDEN",
@@ -27,6 +35,14 @@
       "scores": {
         "BEST LOOK": 6
       },
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
       "ranking": [
         "EDEN",
         "CUNT",
@@ -44,6 +60,20 @@
       "photo": "",
       "scores": {
         "BEST LOOK": 8
+      },
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 2,
+          "2": 1,
+          "3": 1
+        },
+        "LIPSYNC:BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 10
+        }
       },
       "ranking": [
         "EDEN",
@@ -63,6 +93,14 @@
       "scores": {
         "BEST LOOK": 10
       },
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
       "ranking": [
         "COMMANDER",
         "CUNT",
@@ -81,7 +119,101 @@
       "scores": {
         "BEST LOOK": 0
       },
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
       "access_token": "6re2FjKCe9jL3J8fJs5gX_RO9VrRPl9D"
+    },
+    {
+      "id": 6,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {},
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "access_token": "-kmNgNGpU0T8C69Yb98P1zh1-5PTdXVg"
+    },
+    {
+      "id": 7,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {},
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "access_token": "lzGitdaNTxS8fOZKKDqvzHA6ApfIfrnI"
+    },
+    {
+      "id": 8,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {},
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "access_token": "2OdeQu6byNsCZUmW8xex40t1oD37CI62"
+    },
+    {
+      "id": 9,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {},
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 1
+        },
+        "LIPSYNC:BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 10,
+          "3": 10
+        }
+      },
+      "access_token": "5kcoBgV7fce-TeqII1s147lyFCGin4q7"
+    },
+    {
+      "id": 10,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {},
+      "judge_scores": {
+        "BEST LOOK": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "access_token": "9oJSNVa1cVuUNuQKVc8Lz7abMIl_QYoj"
     }
   ],
   "songs": {
@@ -101,5 +233,19 @@
       "Música Nacional 5",
       "Música Nacional 6"
     ]
-  }
+  },
+  "judge_tokens": [
+    "t8ENLrADQADFvj7ObjMw2QwXaZcEsBmK",
+    "IM2QhGzw-yMr-YgHKy2euUzHUqEAFcBx",
+    "vmRpnZd2TK_65STM-fX9tXi8xBw71KBi",
+    "_vjzK1z-GCe5UsSVLV1SRxBWJqb564xw"
+  ],
+  "lipsync_songs": {
+    "BEST LOOK": "Música de Lipsync · BEST LOOK",
+    "DESAFIO DO DRINK": "Música de Lipsync · DESAFIO DO DRINK",
+    "ROAST": "Música de Lipsync · ROAST",
+    "TALENT SHOW": "Música de Lipsync · TALENT SHOW"
+  },
+  "lalaparuza_final_song": "Música da final da LaLaPaRUza",
+  "lalaparuza_third_song": "Música da disputa pelo terceiro lugar"
 }
