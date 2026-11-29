@@ -1,5 +1,5 @@
 {
-  "next_id": 6,
+  "next_id": 11,
   "drags": [
     {
       "id": 1,
@@ -76,6 +76,56 @@
       "photo": "",
       "scores": {
         "BEST LOOK": 0
+      }
+    },
+    {
+      "id": 6,
+      "name": "",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {
+        "BEST LOOK": 2,
+        "ROAST": 0
+      }
+    },
+    {
+      "id": 7,
+      "name": "",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {
+        "BEST LOOK": 5,
+        "ROAST": 5
+      }
+    },
+    {
+      "id": 8,
+      "name": "",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {
+        "BEST LOOK": 0,
+        "ROAST": 0
+      }
+    },
+    {
+      "id": 9,
+      "name": "",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {
+        "BEST LOOK": 0,
+        "ROAST": 0
+      }
+    },
+    {
+      "id": 10,
+      "name": "teste",
+      "group": "Nacional",
+      "photo": "",
+      "scores": {
+        "BEST LOOK": 0,
+        "ROAST": 0
       }
     }
   ],
