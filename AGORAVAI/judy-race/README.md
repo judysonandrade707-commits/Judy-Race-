@@ -14,5 +14,11 @@ Versão com ranking único por participante, seguindo a lógica do Rate a Song f
 
 Execute: `go run .`
 
+## Acesso da equipe e dos participantes
+
+Configure a variável de ambiente `JUDY_ADMIN_PASSWORD` com uma senha forte antes de abrir o painel. No Render, cadastre essa variável em **Environment**. O painel e as rotas de pontuação pedem autenticação; use o usuário `admin` e o valor configurado como senha.
+
+Os links individuais do ranking aparecem na seção LaLaPaRUza do painel. Envie a cada participante somente o link com o nome dela. Os links usam códigos aleatórios; não compartilhe o link de outra pessoa.
+
 ## Cadastro em lote
 O cadastro inicial possui 5 posições para Nacional e 5 para Internacional e um único botão **Adicionar todas as drags**. Posições sem nome são ignoradas.

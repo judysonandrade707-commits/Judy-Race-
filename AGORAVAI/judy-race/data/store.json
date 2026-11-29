@@ -16,7 +16,8 @@
         "CUNT",
         "COMMANDER",
         "FATE"
-      ]
+      ],
+      "access_token": "ToseQL6aArSiv0bVSBqSTjnPXcxt1ydI"
     },
     {
       "id": 2,
@@ -33,7 +34,8 @@
         "PERFECT",
         "FATE",
         "COMMANDER"
-      ]
+      ],
+      "access_token": "SLVs_lxAkFDYvz2DtuyIAL9scV1Es-bW"
     },
     {
       "id": 3,
@@ -50,7 +52,8 @@
         "CUNT",
         "The boy",
         "COMMANDER"
-      ]
+      ],
+      "access_token": "NjMBd-cYLzqEu_c0WMcblSR6exH9Wjux"
     },
     {
       "id": 4,
@@ -67,7 +70,8 @@
         "PERFECT",
         "FATE",
         "EDEN"
-      ]
+      ],
+      "access_token": "qIrqG38baE2ClRr2KNIaSloHc4mh25qg"
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       "photo": "",
       "scores": {
         "BEST LOOK": 0
-      }
+      },
+      "access_token": "6re2FjKCe9jL3J8fJs5gX_RO9VrRPl9D"
     }
   ],
   "songs": {
